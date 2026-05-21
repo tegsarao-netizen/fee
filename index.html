@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypingMaster Pro | Elite Kinetic Suite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;600;700;800&family=JetBrains+Mono:wght=400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="theme-ivory">
+
+<nav class="navbar">
+    <div class="logo">TYPING<span>PRO</span></div>
+    <div class="nav-links">
+        <span onclick="showSection('home')">Dashboard</span>
+        <span onclick="showSection('about')">Motive</span>
+        <span onclick="showSection('practice')">Kinetic Drills</span>
+        <span onclick="showSection('test')">Assessment Mode</span>
+        <span onclick="showSection('game')">Neural Orbit</span>
+        <span onclick="showSection('register')">Sign Up</span>
+        <span onclick="showSection('stats')">Analytics Portal</span>
+    </div>
+    <div class="themes">
+        <button class="dot ivory" onclick="setTheme('ivory')" title="Ivory Cream"></button>
+        <button class="dot linen" onclick="setTheme('linen')" title="Nordic Linen"></button>
+        <button class="dot wine" onclick="setTheme('wine')" title="Bordeaux Wine"></button>
+        <button class="dot night" onclick="setTheme('night')" title="Obsidian Night"></button>
+    </div>
+</nav>
+
+<section id="home" class="section active">
+    <div class="hero-container animate-pop">
+        <div class="hero-content">
+            <span class="badge">v2.5 Engine Active</span>
+            <h1>Refine Your <span>Kinetic Precision</span></h1>
+            <p class="hero-sub">High-fidelity tactile typing environments, diagnostic speed engines, and structural muscle memory micro-drills modeled after elite lexical patterns.</p>
+            <div class="center-btn-wrapper">
+                <button class="btn-theme hover-pop" onclick="scrollToContent()">Explore Core Modules</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-dashboard-content" class="container">
+        <h2 class="section-title">Operational Training Framework</h2>
+        
+        <div class="dashboard-grid">
+            <div class="dashboard-card hover-lift" onclick="showSection('about')">
+                <div class="card-icon">🎯</div>
+                <h3>The Motive Pipeline</h3>
+                <p>Deconstruct the ergonomic intent and algorithmic engineering philosophies backing the platform design.</p>
+                <span class="card-link">View Motive →</span>
+            </div>
+
+            <div class="dashboard-card hover-lift" onclick="showSection('practice')">
+                <div class="card-icon">⌨️</div>
+                <h3>Kinetic Drills</h3>
+                <p>Guided finger placements and key-row stabilization pathways based on Typing.com fundamentals.</p>
+                <span class="card-link">Launch Practice →</span>
+            </div>
+            
+            <div class="dashboard-card hover-lift" onclick="prepareMode('sentence')">
+                <div class="card-icon">⏱️</div>
+                <h3>Assessment Mode</h3>
+                <p>High-stakes time trials featuring audio-dictated loops, adaptive text databases, and live accuracy matrices.</p>
+                <span class="card-link">Begin Testing →</span>
+            </div>
+            
+            <div class="dashboard-card hover-lift" onclick="showSection('game')">
+                <div class="card-icon">🚀</div>
+                <h3>Neural Orbit</h3>
+                <p>A stylized tactical speed match optimized with custom friction coefficients and multiple velocity bands.</p>
+                <span class="card-link">Enter Orbit →</span>
+            </div>
+        </div>
+
+        <div class="subscription-promo-banner elite-box">
+            <div class="promo-info">
+                <span class="premium-badge">Commercial Tier Access</span>
+                <h2>Unlock Infinite Analytical Processing Layers</h2>
+                <p>Your guest terminal tier restricts continuous sequence execution models. Unlock permanent operational tracks, premium corporate data pools, and unthrottled kinetic feedback matrices.</p>
+            </div>
+            <div class="promo-action">
+                <button class="btn-theme" onclick="showSection('register')">Subscribe Matrix Now</button>
+            </div>
+        </div>
+
+        <div class="tactile-lab-banner elite-box" style="margin-top: 30px;">
+            <div class="lab-content">
+                <span class="badge-alt">Tactile Research</span>
+                <h2>Sensory Audio Calibration Lab</h2>
+                <p>Examine interactive structural micro-acoustic feedback rendering. Calibrate muscle reflexes based on audio configurations, processing latency arrays, and cognitive key mappings.</p>
+                <button class="btn-lab" onclick="triggerLabAnimation()">Calibrate Fluid Mechanics</button>
+            </div>
+            <div class="lab-visualization">
+                <div class="wave-container" id="waveVisualizer">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container animate-pop">
+        <div class="config-bar">
+            <div>
+                <h2>The Platform <span>Motive & Philosophy</span></h2>
+                <p class="motivation-text">Architectural intent underlaying the tactile execution matrix.</p>
+            </div>
+        </div>
+        
+        <div class="elite-box about-layout">
+            <div class="about-card">
+                <h3>The "Why" Behind TypingMaster Pro</h3>
+                <p>Modern web interfaces treat interaction layers as passive entry components. TypingMaster Pro was forged to redefine how humans interface with technical layouts by shifting the paradigms from standard chaotic keystrokes to structured fluid kinetic arrays.</p>
+                <p>Drawing core execution architectures inspired by deep muscle-memory systems, this matrix unifies audio-dictation engineering, processing latency trackers, and adaptive friction calculations. The primary motive is simple: isolate specific cognitive finger-travel barriers and clear them using micro-stabilization tracks.</p>
+            </div>
+            <hr style="border: 0; border-top: 1px solid var(--border); margin: 25px 0;">
+            <div class="about-grid-metrics">
+                <div>
+                    <h4>Ergonomic Cadence</h4>
+                    <p>Enforcing complete home-row reliance while keeping key velocity uniform across continuous lexical variations.</p>
+                </div>
+                <div>
+                    <h4>Neural Synchronization</h4>
+                    <p>Blending high-frequency vision loops with simultaneous vocal dictation channels to stabilize processing speed variations.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="practice" class="section">
+    <div class="container animate-pop">
+        <div class="config-bar">
+            <div>
+                <h2>Spatial Muscle Memory <span>Drills</span></h2>
+                <p class="motivation-text">Follow the guide to stabilize finger homes rows and sequence transitions.</p>
+            </div>
+        </div>
+
+        <div class="practice-selector-box elite-box">
+            <div class="lesson-tabs">
+                <button class="lesson-tab active" onclick="loadLesson('homeRow', this)">Home Row Sequences</button>
+                <button class="lesson-tab" onclick="loadLesson('topRow', this)">Top Row Navigation</button>
+                <button class="lesson-tab" onclick="loadLesson('bottomRow', this)">Bottom Row Transitions</button>
+                <button class="lesson-tab" onclick="loadLesson('fullMix', this)">Complex Spatial Array</button>
+            </div>
+            
+            <div class="finger-hint-panel" id="fingerGuideText">
+                Place your Left Index on <kbd>F</kbd> and Right Index on <kbd>J</kbd>. Keep your wrists hovering.
+            </div>
+
+            <div class="text-display" id="practiceDisplay">Select a configuration loop to initialize diagnostics...</div>
+            <textarea id="practiceInput" spellcheck="false" placeholder="Replicate target sequence to advance muscle configuration loops..." disabled></textarea>
+            
+            <div class="center mt-20">
+                <button class="btn-theme hover-pop" id="startPracticeBtn" onclick="startPracticeSession()">Initialize Drill</button>
+            </div>
+
+            <div class="visual-laboratory-workspace">
+                <div class="virtual-keyboard" id="visualKeyboard">
+                    <div class="kb-row">
+                        <div class="key" id="key-q">Q</div><div class="key" id="key-w">W</div><div class="key" id="key-e">E</div><div class="key" id="key-r">R</div><div class="key" id="key-t">T</div>
+                        <div class="key" id="key-y">Y</div><div class="key" id="key-u">U</div><div class="key" id="key-i">I</div><div class="key" id="key-o">O</div><div class="key" id="key-p">P</div>
+                    </div>
+                    <div class="kb-row indent-row-1">
+                        <div class="key" id="key-a">A</div><div class="key" id="key-s">S</div><div class="key" id="key-d">D</div><div class="key" id="key-f">F</div><div class="key" id="key-g">G</div>
+                        <div class="key" id="key-h">H</div><div class="key" id="key-j">J</div><div class="key" id="key-k">K</div><div class="key" id="key-l">L</div>
+                    </div>
+                    <div class="kb-row indent-row-2">
+                        <div class="key" id="key-z">Z</div><div class="key" id="key-x">X</div><div class="key" id="key-c">C</div><div class="key" id="key-v">V</div><div class="key" id="key-b">B</div>
+                        <div class="key" id="key-n">N</div><div class="key" id="key-m">M</div>
+                    </div>
+                    <div class="kb-row">
+                        <div class="key space-key" id="key-space">SPACEBAR</div>
+                    </div>
+                </div>
+
+                <div class="biomechanical-hands">
+                    <div class="hand left-hand">
+                        <div class="hand-title">Left Hand</div>
+                        <div class="finger-container">
+                            <div class="finger pinky" id="fin-L5"><span>P</span></div>
+                            <div class="finger ring" id="fin-L4"><span>R</span></div>
+                            <div class="finger middle" id="fin-L3"><span>M</span></div>
+                            <div class="finger index" id="fin-L2"><span>I</span></div>
+                            <div class="finger thumb" id="fin-L1"><span>T</span></div>
+                        </div>
+                    </div>
+                    <div class="hand right-hand">
+                        <div class="hand-title">Right Hand</div>
+                        <div class="finger-container">
+                            <div class="finger thumb" id="fin-R1"><span>T</span></div>
+                            <div class="finger index" id="fin-R2"><span>I</span></div>
+                            <div class="finger middle" id="fin-R3"><span>M</span></div>
+                            <div class="finger ring" id="fin-R4"><span>R</span></div>
+                            <div class="finger pinky" id="fin-R5"><span>P</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="test" class="section">
+    <div class="container animate-pop">
+        <div class="config-bar">
+            <div>
+                <h2>Mode: <span id="activeModeDisplay">Standard Text Corpus</span></h2>
+                <div id="testMotivation" class="motivation-text">"Sustained rhythmic cadence beats raw frantic acceleration."</div>
+            </div>
+            <button class="btn-secondary" onclick="openRepositoryDialog()">Browse Library Corpus Database</button>
+        </div>
+
+        <div class="audio-control-panel elite-box">
+            <div class="audio-header">
+                <div class="audio-title-group">
+                    <h3>Voice Dictation Synthesis Pipeline</h3>
+                    <p class="sub-label">Simultaneous audio dictation text delivery structure during execution arrays.</p>
+                </div>
+                <div class="switch-container">
+                    <span class="accent-label">Accent Profile: <strong>UK British Female English</strong></span>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="voiceToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+            
+            <div class="audio-controls-body">
+                <div class="range-group">
+                    <label>Acoustic Dictation Tempo Velocity</label>
+                    <input type="range" id="voiceSpeedRange" min="0.3" max="1.3" step="0.05" value="0.75" oninput="syncVoiceSpeed(this.value)">
+                </div>
+                <div class="speed-presets-wrapper">
+                    <label>Acoustic Presets</label>
+                    <div class="speed-presets">
+                        <button class="preset-btn" id="voicePresetLow" onclick="setPresetVoiceSpeed(0.4, this)">Adagio (0.4x)</button>
+                        <button class="preset-btn active" id="voicePresetMed" onclick="setPresetVoiceSpeed(0.75, this)">Andante (0.75x)</button>
+                        <button class="preset-btn" id="voicePresetHigh" onclick="setPresetVoiceSpeed(1.2, this)">Allegro (1.2x)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-box elite-box">
+            <div id="textDisplay" class="text-display">Select a text corpus database variant and execute parameters...</div>
+            <textarea id="typingInput" spellcheck="false" placeholder="Begin matching code blocks or literal sequences to capture velocity profiles..." disabled></textarea>
+        </div>
+        
+        <div class="live-stats-bar">
+            <div class="l-stat">WPM <span id="wpm">0</span></div>
+            <div class="l-stat">ACCURACY <span id="accuracy">0%</span></div>
+            <div class="l-stat">TIME REMAINING <span id="timerDisplay">60</span></div>
+        </div>
+        
+        <div class="center mt-20 button-action-row">
+            <button class="btn-theme hover-pop" id="startTestBtn" onclick="startTest()">Begin Assessment Run</button>
+            <button class="btn-stop hidden" id="stopTestBtn" onclick="abortTestSession()">Abort Run</button>
+        </div>
+    </div>
+</section>
+
+<section id="game" class="section">
+    <div class="container center animate-pop">
+        <h2>Neural <span>Orbit Velocity</span></h2>
+        <p class="sub-label">Deconstruct atmospheric lexical nodes before they breach regional telemetry baselines.</p>
+        
+        <div class="game-control-deck elite-box">
+            <div class="game-mode-row">
+                <button class="game-mode-btn active" onclick="changeGameTier('vintage', this)">Vintage Lounge</button>
+                <button class="game-mode-btn" onclick="changeGameTier('stratos', this)">Stratosphere Drift</button>
+                <button class="game-mode-btn" onclick="changeGameTier('hyper', this)">Hyperion Nexus</button>
+            </div>
+            
+            <div class="game-speed-slider-box">
+                <label for="gameSpeedSlider">Friction Velocity Factor: <span id="gameSpeedDisplay">6500ms</span></label>
+                <input type="range" id="gameSpeedSlider" min="4000" max="9000" step="250" value="6500" oninput="updateGameVelocitySlider(this.value)">
+            </div>
+        </div>
+
+        <div id="gameArena" class="game-arena elite-box">
+            <div class="telemetry-line"></div>
+        </div>
+        
+        <div class="game-footer-controls">
+            <input type="text" id="gameInput" placeholder="Match active cascading node inputs..." disabled>
+            <div class="game-stats-group">
+                <div class="l-stat-sm">SCORE <span id="gameScoreVal">0</span></div>
+            </div>
+            <div class="game-btn-actions">
+                <button class="btn-theme" id="startGameBtn" onclick="startGame()">Engage Orbit</button>
+                <button class="btn-stop hidden" id="stopGameBtn" onclick="stopGameSystem()">Disengage</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="register" class="section">
+    <div class="container animate-pop">
+        <h2 class="center">Student Profile <span>Identity & Subscription</span></h2>
+        <div class="auth-box elite-box">
+            <form id="registrationForm" onsubmit="handleFormSubmit(event)">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <input type="text" id="regName" placeholder="Full Professional Name" oninput="validateField('regName')">
+                        <span class="error-msg" id="regNameError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="regUser" placeholder="Unique User Identifier Mapping" oninput="validateField('regUser')">
+                        <span class="error-msg" id="regUserError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="regEmail" placeholder="Email Address Array" oninput="validateField('regEmail')">
+                        <span class="error-msg" id="regEmailError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="regAge" placeholder="Age Parameter Profile" oninput="validateField('regAge')">
+                        <span class="error-msg" id="regAgeError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="regPass" placeholder="Access Token Password (Min 8)" oninput="validateField('regPass')">
+                        <span class="error-msg" id="regPassError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="regPhone" placeholder="Mobile Verification Target (10 digits)" oninput="validateField('regPhone')">
+                        <span class="error-msg" id="regPhoneError"></span>
+                    </div>
+                    
+                    <div class="input-group selection-input-wrapper">
+                        <select id="regPlan" onchange="validateField('regPlan')">
+                            <option value="">-- Choose Access Matrix Subscription --</option>
+                            <option value="student">Academic Core Access ($4.99/mo)</option>
+                            <option value="pro">Pro Velocity Unlocked ($9.99/mo)</option>
+                            <option value="enterprise">Corporate Multi-Seat License ($49.99/mo)</option>
+                        </select>
+                        <span class="error-msg" id="regPlanError"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="regPromo" placeholder="Optional Enterprise Promo Code" oninput="validateField('regPromo')">
+                        <span class="error-msg" id="regPromoError"></span>
+                    </div>
+                </div>
+                <div id="formSuccess" class="hidden-msg">Profile Database Matrix Registered & Subscription Verified!</div>
+                <button type="submit" id="submitBtn" class="btn-theme" style="width:100%; margin-top:20px;" disabled>Authorize Profile & Activate Subscription</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section id="stats" class="section">
+    <div class="container animate-pop">
+        <h2 class="center">Diagnostic <span>Telemetry Analytics</span></h2>
+        <div class="elite-box">
+            <canvas id="statsChart" width="400" height="190"></canvas>
+            <p class="center" style="margin-top:25px; opacity:0.5; font-size: 0.85rem;">Telemetry records represent historical data points mapped across consecutive training loops.</p>
+        </div>
+    </div>
+</section>
+
+<div id="paywallModal" class="modal-overlay" style="z-index: 5000;">
+    <div class="modal-wrapper elite-box animate-pop" style="text-align: center;">
+        <div class="progression-banner">🔒</div>
+        <h3>Free Operational Evaluation Exhausted</h3>
+        <p id="paywallModalText">You have breached your unverified matrix allotment boundaries (3 Speed Assessments, 2 Practice Drills, or 2 Orbit Rounds). Complete subscription profiling to safely execute more tactical evaluations.</p>
+        <div class="center">
+            <button class="btn-theme" onclick="redirectPaywallToSignup()">Complete Commercial Subscription</button>
+        </div>
+    </div>
+</div>
+
+<div id="progressionModal" class="modal-overlay">
+    <div class="modal-wrapper elite-box animate-pop">
+        <div class="progression-banner">🏆</div>
+        <h3>Target Performance Parameters Exceeded!</h3>
+        <p id="progressionModalText">Exceptional processing metrics achieved. Would you like to initialize the adaptive extreme endurance trial to map baseline stress limits?</p>
+        <div class="modal-action-footer-row">
+            <button class="btn-theme" onclick="acceptEnduranceChallenge()">Accept Endurance Run</button>
+            <button class="btn-secondary" onclick="dismissProgressionModal('chart')">Analyze Graph Metrics</button>
+            <button class="btn-flat" onclick="dismissProgressionModal('close')">Later</button>
+        </div>
+    </div>
+</div>
+
+<div id="repoModal" class="modal-overlay" onclick="closeRepositoryDialog()">
+    <div class="modal-wrapper elite-box animate-pop" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <h3>Text Corpus Database Repositories</h3>
+            <button class="close-modal-btn" onclick="closeRepositoryDialog()">&times;</button>
+        </div>
+        <div class="modal-search-wrapper">
+            <input type="text" id="repoSearchInput" placeholder="Filter databases by categories, source materials, or titles..." oninput="filterRepositoryList()">
+        </div>
+        
+        <div class="quick-category-pills">
+            <span onclick="filterByCategory('all')">All Material</span>
+            <span onclick="filterByCategory('academic')">Students / Academic</span>
+            <span onclick="filterByCategory('technical')">Data Entry / Systems</span>
+            <span onclick="filterByCategory('literature')">Novels / Literature</span>
+        </div>
+
+        <div class="repo-list-container" id="repoList"></div>
+    </div>
+</div>
+
+<footer class="app-footer">
+    <div class="footer-container">
+        <div class="footer-info">
+            <p><strong>TypingMaster Pro</strong> is an advanced, high-fidelity kinetic diagnostics suite built to train spatial muscle memory configurations and rhythm synchronization pathways. The platform combines visual response telemetry charts, audio dictation loops, and velocity band challenges to eliminate key-row travel friction loops cleanly.</p>
+        </div>
+        <div class="footer-nav">
+            <span onclick="showSection('home')">Dashboard</span>
+            <span onclick="showSection('about')">About Motive</span>
+            <span onclick="showSection('practice')">Drills</span>
+            <span onclick="showSection('test')">Assessments</span>
+            <span onclick="showSection('game')">Orbit Engine</span>
+            <span onclick="showSection('register')">Sign Up</span>
+        </div>
+        <div class="footer-copyright">
+            &copy; 2026 TypingMaster Pro Systems Matrix. Premium Corporate Security Framework Layer Active.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
